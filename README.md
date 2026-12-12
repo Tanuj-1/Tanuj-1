@@ -1,3 +1,5 @@
+<p align="center"><img src="./banner.svg" alt="Tanuj Sharma, Java Full Stack Developer" width="100%"></p>
+
 # Hi, I'm Tanuj Sharma 👋
 
 ### Java Full Stack Developer | MES Engineer at Califonix | Noida, India
@@ -40,6 +42,10 @@ I build web applications with Java, Spring Boot, Hibernate and React.js.
 | [Java-JDBC-Practice](https://github.com/Tanuj-1/Java-JDBC-Practice) | Database connectivity with JDBC |
 | [ZEPTO-Backend-using-Java-](https://github.com/Tanuj-1/ZEPTO-Backend-using-Java-) | Zepto backend in Java |
 | [Dynamic-Web-Project-](https://github.com/Tanuj-1/Dynamic-Web-Project-) | Java dynamic web project |
+
+## 🧊 My Contributions in 3D
+
+![3D contribution graph](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ## 📫 Connect
 
